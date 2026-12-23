@@ -20,3 +20,5 @@ presents evidence. That restraint is funnier and sadder than a direct plea.
 
 `main.ts` hard-validates the contract: single line, ≤160 chars, names the
 mug, states the grievance ("empty"), first person, lowercase opener.
+
+Validated locally before submission.
